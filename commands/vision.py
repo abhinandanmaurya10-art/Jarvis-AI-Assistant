@@ -53,5 +53,5 @@ def take_screenshot():
     cap.release()
     cv2.destroyAllWindows()
     
-# x= start_face_detection()
-# y=take_screenshot()
+x= start_face_detection()
+y=take_screenshot()
